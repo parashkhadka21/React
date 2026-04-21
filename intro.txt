@@ -1,0 +1,18 @@
+React: It is the library of JS(java script) to overcome problem in dom
+It single page application: show data only in single page
+
+//multipage appln: page reload so it is slow  read whole file 
+
+function+function=module
+module+module=package
+package+package=library
+library+library=framework
+//framework :folder str defined, routing, full complete 
+
+
+//npm :node package manager :website
+//npx
+// vite :tool for faster package install
+npm create vite@latest .
+
+//components in react
